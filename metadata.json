@@ -1,0 +1,5 @@
+{
+  "name": "Transcript Synthesizer AI",
+  "description": "An AI-powered tool to analyze and synthesize transcripts from interviews, podcasts, or books. It identifies speakers, extracts key topics, and curates individual opinions for easy sharing on social media.",
+  "requestFramePermissions": []
+}
